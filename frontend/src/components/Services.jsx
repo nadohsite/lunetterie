@@ -7,7 +7,7 @@ const Services = () => {
     {
       icon: Eye,
       title: 'Examen de vue',
-      description: 'Obtenez un diagnostic précis grâce à notre matériel moderne et à l'expertise de notre équipe.',
+      description: "Obtenez un diagnostic précis grâce à notre matériel moderne et à l'expertise de notre équipe.",
       image: 'https://images.unsplash.com/photo-1517948430535-1e2469d314fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxleWUlMjBleGFtaW5hdGlvbnxlbnwwfHx8fDE3NjI0Mjc3OTB8MA&ixlib=rb-4.1.0&q=85',
       color: 'emerald',
     },
